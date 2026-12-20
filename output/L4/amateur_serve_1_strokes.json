@@ -1,0 +1,50 @@
+[
+ {
+  "start": 25,
+  "backswing_end": 34,
+  "contact": 47,
+  "end": 57
+ },
+ {
+  "start": 189,
+  "backswing_end": 194,
+  "contact": 204,
+  "end": 217
+ },
+ {
+  "start": 433,
+  "backswing_end": 443,
+  "contact": 452,
+  "end": 469
+ },
+ {
+  "start": 653,
+  "backswing_end": 658,
+  "contact": 668,
+  "end": 682
+ },
+ {
+  "start": 950,
+  "backswing_end": 957,
+  "contact": 971,
+  "end": 981
+ },
+ {
+  "start": 1096,
+  "backswing_end": 1108,
+  "contact": 1122,
+  "end": 1133
+ },
+ {
+  "start": 1254,
+  "backswing_end": 1260,
+  "contact": 1269,
+  "end": 1288
+ },
+ {
+  "start": 1678,
+  "backswing_end": 1683,
+  "contact": 1697,
+  "end": 1704
+ }
+]

@@ -1,0 +1,118 @@
+{
+  "clip": "sinner_1",
+  "fps": 30,
+  "type": "forehand",
+  "side": "right",
+  "phases": {
+    "start": {
+      "frame": 286,
+      "angles": {
+        "elbow": {
+          "deg": 85.5,
+          "reliable": true,
+          "confidence": 0.631
+        },
+        "shoulder": {
+          "deg": 8.0,
+          "reliable": true,
+          "confidence": 0.656
+        },
+        "knee": {
+          "deg": 122.1,
+          "reliable": true,
+          "confidence": 0.656
+        },
+        "tilt": {
+          "deg": 21.3,
+          "reliable": true,
+          "confidence": 0.627
+        }
+      },
+      "wrist_px_s": 147.2
+    },
+    "backswing_end": {
+      "frame": 302,
+      "angles": {
+        "elbow": {
+          "deg": 169.1,
+          "reliable": true,
+          "confidence": 0.685
+        },
+        "shoulder": {
+          "deg": 61.4,
+          "reliable": true,
+          "confidence": 0.685
+        },
+        "knee": {
+          "deg": 157.3,
+          "reliable": true,
+          "confidence": 0.723
+        },
+        "tilt": {
+          "deg": 0.6,
+          "reliable": true,
+          "confidence": 0.685
+        }
+      },
+      "wrist_px_s": 396.9
+    },
+    "contact": {
+      "frame": 307,
+      "angles": {
+        "elbow": {
+          "deg": 172.9,
+          "reliable": true,
+          "confidence": 0.716
+        },
+        "shoulder": {
+          "deg": 44.8,
+          "reliable": true,
+          "confidence": 0.716
+        },
+        "knee": {
+          "deg": 121.9,
+          "reliable": true,
+          "confidence": 0.73
+        },
+        "tilt": {
+          "deg": 3.1,
+          "reliable": true,
+          "confidence": 0.704
+        }
+      },
+      "wrist_px_s": 933.9
+    },
+    "end": {
+      "frame": 318,
+      "angles": {
+        "elbow": {
+          "deg": 70.9,
+          "reliable": false,
+          "confidence": 0.362
+        },
+        "shoulder": {
+          "deg": 31.2,
+          "reliable": false,
+          "confidence": 0.393
+        },
+        "knee": {
+          "deg": 128.7,
+          "reliable": true,
+          "confidence": 0.687
+        },
+        "tilt": {
+          "deg": 6.8,
+          "reliable": true,
+          "confidence": 0.565
+        }
+      },
+      "wrist_px_s": 151.8
+    }
+  },
+  "peak_wrist": {
+    "frame": 306,
+    "px_s": 1025.4
+  },
+  "units": "Углы в градусах в плоскости кадра. Наклон от вертикали. Скорость правой кисти в пикселях в секунду.",
+  "reliability": "Низкая уверенность при min(conf) < 0.45 или отрезке короче 0.22 торса. Даже надёжная точка не устраняет перспективное сокращение."
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "start": 20,
+  "backswing_end": 24,
+  "contact": 33,
+  "end": 41
+ },
+ {
+  "start": 255,
+  "backswing_end": 259,
+  "contact": 271,
+  "end": 281
+ },
+ {
+  "start": 742,
+  "backswing_end": 749,
+  "contact": 758,
+  "end": 767
+ }
+]
